@@ -1,5 +1,19 @@
 # Seorin's Portfolio
 
+## 개인 포트폴리오 | seorin-cho
+
+웹 개발을 배우며 만든 결과물과 구현 과정을 소개하는 개인 사이트입니다. [포트폴리오 실행](https://seorin-cho.github.io/my-portfolio/)에서 About Me와 My Activities를 선택하면 자기소개와 활동 내용을 볼 수 있습니다.
+
+### 직접 구현하고 확인한 부분
+
+- **콘텐츠 구성** — Hugo Profile 테마의 예시를 제 학습 기록으로 바꾸고, 활동별로 목적과 작업 과정, 결과를 정리했습니다.
+- **키보드 탐색** — 반복되는 메뉴를 건너뛸 수 있도록 [본문 바로가기](https://github.com/seorin-cho/my-portfolio/commit/e3d2e6440d306697280d953392351c84c315907b)를 추가했습니다. 첫 화면에서 Tab을 누르면 링크가 나타나고 Enter를 누르면 본문으로 이동합니다.
+- **오류 페이지** — [잘못된 주소](https://seorin-cho.github.io/my-portfolio/not-found-check/)에서도 프로젝트 홈으로 돌아올 수 있도록 복귀 링크를 만들었습니다. 마우스 클릭과 키보드 입력으로 모두 [복귀 동작을 확인했습니다](https://github.com/seorin-cho/my-portfolio/commit/83077ec2325daebff700c8618701a512042a2135).
+- **배포** — Hugo와 Dart Sass로 사이트를 빌드하고, main 브랜치가 변경되면 GitHub Actions가 GitHub Pages에 배포하도록 구성했습니다.
+
+[소스 코드](https://github.com/seorin-cho/my-portfolio) · [빌드 명령](#build-commands-and-files) · [실행 및 배포 절차](#reproduce-the-build-with-github-actions)
+
+
 Personal portfolio built with Hugo Profile and deployed to GitHub Pages.
 
 - Website: https://seorin-cho.github.io/my-portfolio/
